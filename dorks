@@ -1,0 +1,7 @@
+exposed docs : page.mimeType:"application/pdf" AND domain:example.com
+exposed zips : page.mimeType:"application/zip" AND domain:example.com
+reverse dns  : page.ptr:domain.com
+domain:example.com AND page.url:.jsp
+domain:example.com AND page.url:php
+
+  
